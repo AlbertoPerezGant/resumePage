@@ -5,14 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>albperez</title>
     <link rel="stylesheet" href="assets/css/all.css">
-    <link rel="icon" type="image/png" href="assets/images/APG_logo.png">
+    <link rel="preload" href="data/data.json" as="fetch" crossorigin>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
 </head>
 <body>
     <nav class="navbar" data-component="navbar"></nav>
     <section id="home" class="container main-container">
         <div class="hero-heading">
             <h1 id="hero-title-js" class="hero-title"></h1>
-            <img class="hero-photo" src="assets/images/foto_albperez.png" alt="Portrait of Alberto Perez Gant" width="160" height="160">
+            <img class="hero-photo" src="assets/images/foto_albperez.webp" alt="Portrait of Alberto Perez Gant" width="160" height="160">
         </div>
         <div id="hero-subtitle-js" class="hero-subtitle"></div>
         <div class="hero-description">
@@ -24,29 +25,26 @@
         </div>
     </section>
     <div class="container main-container">
-        
         <div id="skills" class="skills">
             <h2>Skills</h2>
             <div id="skills-badges-js" class="skills-badges"></div>
         </div>
 
-        
-
         <!-- Experience Section (stacked cards) -->
         <div id="experience" class="experience-section">
-            <h2 class="experience-title">Professional Experience</h2>
+            <h2>Professional Experience</h2>
             <div id="experience-list-js" class="experience-list"></div>
         </div>
 
         <!-- Projects Section v2 -->
         <div id="projects" class="projects-section-v2">
-          <h2 class="projects-title-v2">Featured Projects</h2>
+          <h2>Featured Projects</h2>
           <div id="projects-grid-js" class="projects-grid-v2"></div>
         </div>
 
         <!-- Education Section -->
         <div id="education" class="education-section">
-            <h2 class="education-title">Education</h2>
+            <h2>Education</h2>
             <div id="education-list-js" class="education-list"></div>
         </div>
 
@@ -67,7 +65,7 @@
     </div>
     <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top">↑</a>
     <footer class="footer" data-component="footer"></footer>
-    <script src="assets/js/components.js"></script>
-    <script src="assets/js/scripts.js"></script>
+    <script src="assets/js/components.js?v=2"></script>
+    <script src="assets/js/scripts.js?v=2"></script>
 </body>
 </html>

@@ -5,8 +5,7 @@
 .education-info { display: flex; flex-direction: column; gap: 4px; }
 .education-degree { font-size: 1rem; font-weight: 600; }
 .education-school, .education-date { color: var(--muted); font-size: 0.9rem; }
-.education-date { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
-.education-date svg { display: none; }
+.education-date { flex-shrink: 0; }
 
 @media (max-width: 700px) {
     .education-section { margin-bottom: 64px; }

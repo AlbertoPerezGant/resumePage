@@ -41,9 +41,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #91b4e5; outline-offs
     backdrop-filter: blur(12px);
 }
 
-.navbar-logo { display: none; }
 .navbar-title { color: var(--ink); font-size: 0.95rem; font-weight: 650; text-decoration: none; }
-.navbar-title:hover { cursor: pointer; }
 .menu-toggle { display: none; }
 .nav-links { display: flex; gap: 26px; margin-left: auto; }
 .nav-links a { color: var(--muted); font-size: 0.9rem; text-decoration: none; transition: color 150ms ease; }
@@ -54,7 +52,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #91b4e5; outline-offs
     flex-direction: column;
     align-items: stretch;
     width: min(100% - 48px, 900px);
-    min-height: auto;
     margin: 0 auto;
     padding: 0;
 }
@@ -62,7 +59,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #91b4e5; outline-offs
 h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 h1, .hero-title { margin: 0; font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 650; letter-spacing: -0.055em; }
 h2 { margin: 0 0 24px; font-size: 1.6rem; font-weight: 620; letter-spacing: -0.035em; }
-h2::before { content: none; }
 h3 { font-size: 1.05rem; }
 p { margin: 16px 0; padding: 0; }
 strong { color: var(--ink); font-weight: 650; }

@@ -19,7 +19,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (navbar) {
         const prefix = navbar.dataset.prefix || '';
         navbar.innerHTML = `
-            <div class="navbar-logo">APG</div>
             <a class="navbar-title" href="${prefix}#home">Alberto Perez Gant</a>
             <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">☰</button>
             <div class="nav-links" id="primary-navigation">

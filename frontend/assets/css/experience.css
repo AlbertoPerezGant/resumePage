@@ -6,8 +6,7 @@
 .experience-info { display: flex; flex-direction: column; gap: 0.3rem; }
 .experience-info ul { margin: 0; padding-left: 19px; color: var(--muted); }
 .experience-info li { padding: 2px 0; }
-.experience-date { display: flex; align-items: center; gap: 7px; flex-shrink: 0; color: var(--muted); font-size: 0.9rem; }
-.experience-date svg { display: none; }
+.experience-date { flex-shrink: 0; color: var(--muted); font-size: 0.9rem; }
 
 @media (max-width: 700px) {
     .experience-section { margin-bottom: 64px; }

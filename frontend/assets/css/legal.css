@@ -1,14 +1,11 @@
 /* Página legal (privacy.html) */
 .container.main-container.legal-container {
-    justify-content: flex-start;
-    align-items: stretch;
     min-height: 60vh;
     max-width: 800px;
     padding: 40px 20px 60px;
 }
 
 .legal-title {
-    text-align: left;
     font-size: 2.2rem;
     margin: 0;
 }
@@ -29,7 +26,6 @@
 }
 
 .legal-container h2 {
-    text-align: left;
     font-size: 1.4rem;
     margin: 2rem 0 0.3rem;
 }

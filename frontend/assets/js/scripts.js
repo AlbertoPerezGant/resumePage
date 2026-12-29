@@ -68,7 +68,6 @@ async function loadAndRenderDynamicData() {
             </ul>
           </div>
           <div class="experience-date">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10m-12 8a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v12z"/></svg>
             <span>${exp.date}</span>
           </div>
         </div>
@@ -85,7 +84,6 @@ async function loadAndRenderDynamicData() {
                 <div class="education-school">${edu.school}</div>
             </div>
             <div class="education-date">
-                <svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" width=\"20\" height=\"20\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7V3m8 4V3m-9 8h10m-12 8a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v12z\"/></svg>
                 <span>${edu.date}</span>
             </div>
         </div>
@@ -98,7 +96,7 @@ async function loadAndRenderDynamicData() {
       projectsGrid.innerHTML = data.projects.map(project => `
         <div class="project-card-v2">
           <div class="project-title-row">
-            <svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" width=\"20\" height=\"20\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M18 13V6a2 2 0 00-2-2H8a2 2 0 00-2 2v7m12 0a2 2 0 01-2 2H8a2 2 0 01-2-2m12 0v5a2 2 0 01-2 2H8a2 2 0 01-2-2v-5\"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 13V6a2 2 0 00-2-2H8a2 2 0 00-2 2v7m12 0a2 2 0 01-2 2H8a2 2 0 01-2-2m12 0v5a2 2 0 01-2 2H8a2 2 0 01-2-2v-5"/></svg>
             ${project.title}
           </div>
           <div class="project-description">${project.description}</div>
@@ -113,4 +111,7 @@ async function loadAndRenderDynamicData() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', loadAndRenderDynamicData);
+// Only the main page renders data.json
+if (document.getElementById('hero-title-js')) {
+  loadAndRenderDynamicData();
+}
