@@ -275,18 +275,21 @@
       "icon": "chart",
       "degree": { "en": "MSc Data Science", "es": "Máster en Ciencia de Datos" },
       "short": "UOC",
+      "logo": "assets/images/uoc.webp",
       "school": "Universitat Oberta de Catalunya"
     },
     {
       "icon": "building",
       "degree": { "en": "MSc Industrial Engineering", "es": "Máster en Ingeniería Industrial" },
       "short": "UPV",
+      "logo": "assets/images/upv.webp",
       "school": "Universitat Politècnica de València"
     },
     {
       "icon": "gear",
       "degree": { "en": "Degree in Mechanical Engineering", "es": "Grado en Ingeniería Mecánica" },
       "short": "UCO",
+      "logo": "assets/images/uco.webp",
       "school": "Universidad de Córdoba"
     }
   ],

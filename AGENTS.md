@@ -36,9 +36,10 @@ nginx.conf                   Configuración del sitio en Nginx
   `coral`) y la traducción de las etiquetas de los proyectos.
 - Los títulos de sección, el menú, los botones y los enlaces de contacto están en
   `frontend/index.html`, con el español en el atributo `data-es`.
-- Al cambiar `data.json`, `site.js` o `scenes.js`, el navegador puede tardar hasta
+- Al cambiar los datos, el CSS o el JavaScript, el navegador puede tardar hasta
   una hora en mostrar la versión nueva por la caché. Si cambia la estructura del
-  JSON, sube el `?v=` en `index.html` y en `render.js` (deben coincidir).
+  JSON, sube el `?v=` de `data.json` y `render.js` en todos los archivos que los
+  cargan (`index.html`, `render.js`, `site.js` y `scenes.js`).
 - La portada 3D de un proyecto es la escena de `frontend/assets/js/scenes.js` que
   se llama como su `id`. Un proyecto nuevo necesita su escena, o un bloque
   `architecture` como el de Savia.
