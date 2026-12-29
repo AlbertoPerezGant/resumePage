@@ -86,7 +86,6 @@
         "es": "Aplicación web para gestionar olivares sin cobertura, en desarrollo. Arquitectura offline-first: cada cambio se guarda primero en el móvil y se sincroniza con el servidor cuando vuelve la red."
       },
       "tags": ["React", "TypeScript", "IndexedDB", "Supabase", "PostgreSQL", "PostGIS"],
-      "link": { "url": "https://github.com/AlbertoPerezGant/Savia-app", "label": {"en": "Read the code", "es": "Ver el código"} },
       "architecture": {
         "images": [
           { "src": "assets/images/savia-finca.webp", "alt": "Savia: farm page with its shape, area and number of trees" },
