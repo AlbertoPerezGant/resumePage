@@ -1,6 +1,10 @@
-@import 'global.css';
-@import 'styles.css';
-@import 'experience.css';
-@import 'education.css';
-@import 'projects-v2.css';
-@import 'legal.css';
+@import 'base.css?v=3';
+@import 'header.css?v=3';
+@import 'hero.css?v=3';
+@import 'profile.css?v=3';
+@import 'expertise.css?v=3';
+@import 'projects.css?v=3';
+@import 'experience.css?v=3';
+@import 'stack.css?v=3';
+@import 'contact.css?v=3';
+@import 'legal.css?v=3';

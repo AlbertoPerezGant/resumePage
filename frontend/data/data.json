@@ -1,110 +1,382 @@
 {
   "hero": {
-    "name": "Alberto Perez Gant",
-    "subtitle": "Software Engineer | Data & AI Specialist",
-    "description": "<strong>Industrial Engineer and Data Scientist</strong> with over 7 years of professional experience spanning industrial engineering and end-to-end data and AI projects—from data engineering and Python API/backend development to machine learning modeling and production deployment. Experienced in leading R&D initiatives and technical teams in the industrial sector, combining strategic perspective with hands-on delivery across full-stack development, cloud, and automation."
+    "title": [{"en": "Full stack engineer", "es": "Ingeniero full stack"}, {"en": "Data & AI", "es": "Datos & IA"}],
+    "description": {
+      "en": "Over 7 years turning industrial data into pipelines, models and applications. From the lakehouse to the screen.",
+      "es": "Más de 7 años convirtiendo datos industriales en pipelines, modelos y aplicaciones. Desde el lakehouse hasta la pantalla."
+    }
   },
-  "skills": [
-    "Python",
-    "SQL",
-    "Machine Learning",
-    "Deep Learning",
-    "Reinforcement Learning",
-    "Apache Airflow",
-    "Spark",
-    "PySpark",
-    "PostgreSQL",
-    "Docker",
-    "Git",
-    "Azure",
-    "Power BI"
-  ],
-  "experience": [
+  "profile": {
+    "greeting": { "en": "Hi, I'm Alberto.", "es": "Hola, soy Alberto." },
+    "description": {
+      "en": "I come from industrial engineering and, over the years, I've added data, AI and software to it. First I try to understand the problem properly. Then I get the data ready, build whatever it takes and stay with it until it really works.",
+      "es": "Vengo de la ingeniería industrial y, con los años, he ido sumando los datos, la IA y el software. Primero intento entender bien el problema. Después preparo los datos, construyo lo que haga falta y sigo ahí hasta que funciona de verdad."
+    },
+    "facts": [
+      { "icon": "work", "parts": ["Data Scientist", {"en": "Digital Industry", "es": "Industria Digital"}, "AIMPLAS"] },
+      { "icon": "location", "parts": [{"en": "Valencia, Spain", "es": "Valencia, España"}] },
+      {
+        "icon": "studies",
+        "parts": [{"en": "Data Science", "es": "Ciencia de Datos"}, {"en": "Industrial Engineering", "es": "Ingeniería Industrial"}],
+        "stacked": true
+      }
+    ]
+  },
+  "expertise": [
     {
-      "title": "AIMPLAS - Data Scientist, Digital Industry",
-      "date": "Nov 2021 - Present",
-      "responsibilities": [
-        "Led the implementation of the organization’s data lakehouse architecture, creating a scalable foundation for analytics and AI workloads.",
-        "Designed and deployed end-to-end data pipelines for technical and experimental data ingestion, transformation, and modeling using Microsoft Fabric and PySpark.",
-        "Applied machine learning and NLP to technical documentation for information extraction and decision support in R&D projects.",
-        "Automated analytical workflows, managed R&D projects with industrial partners, and supported data governance.",
-        "Used Python (Pandas, NumPy, scikit-learn), SQL, and unstructured data in collaboration with engineering and laboratory teams."
+      "scene": "data",
+      "distance": 8.6,
+      "title": { "en": "Data", "es": "Datos" },
+      "description": {
+        "en": "A model is worth as much as its data. I design the architecture, automate ingestion and check quality before analysing anything.",
+        "es": "Un modelo vale lo que valen sus datos. Diseño la arquitectura, automatizo la ingesta y controlo la calidad antes de analizar nada."
+      },
+      "points": [
+        { "en": "Lakehouse architecture on Microsoft Fabric", "es": "Arquitectura lakehouse en Microsoft Fabric" },
+        { "en": "Pipelines with PySpark, Python and SQL", "es": "Pipelines con PySpark, Python y SQL" },
+        { "en": "Data governance and Power BI", "es": "Gobierno del dato y Power BI" }
       ]
     },
     {
-      "title": "UPV / Multidisciplinar Mathematics Institute - Machine Learning & Data Engineer (Applied R&D)",
-      "date": "Sep 2019 - Nov 2021",
-      "responsibilities": [
-        "Designed and trained computer vision models for image detection and classification with TensorFlow and PyTorch, taking machine learning models from experimentation to practical use.",
-        "Analyzed data and queried SQL and JSON databases to produce insights for research and infrastructure projects.",
-        "Developed scientific and automation software in Python, Bash, and MATLAB, including reproducible reporting pipelines.",
-        "Contributed to hardware-focused R&D, including the design and integration of electronic systems, embedded components, and prototype manufacturing and validation.",
-        "Prepared technical documentation and project reports for stakeholders."
+      "scene": "gears",
+      "distance": 8.4,
+      "title": { "en": "Engineering", "es": "Ingeniería" },
+      "description": {
+        "en": "I build the whole application: database, API and interface. With permissions, tests and continuous integration from the start.",
+        "es": "Construyo la aplicación entera: base de datos, API e interfaz. Con permisos, tests e integración continua desde el principio."
+      },
+      "points": [
+        { "en": "Interfaces with React and TypeScript", "es": "Interfaces con React y TypeScript" },
+        { "en": "APIs with Python, FastAPI and Django", "es": "APIs con Python, FastAPI y Django" },
+        "PostgreSQL, Docker, GitHub Actions"
+      ]
+    },
+    {
+      "scene": "brain",
+      "distance": 7.8,
+      "title": { "en": "AI", "es": "IA" },
+      "description": {
+        "en": "I take models from experiment to practical use, on the data industry really has: documents, images and sensors.",
+        "es": "Llevo modelos del experimento al uso práctico, sobre los datos que la industria tiene de verdad: documentos, imágenes y sensores."
+      },
+      "points": [
+        { "en": "NLP on technical documents", "es": "PLN sobre documentación técnica" },
+        { "en": "Computer vision with PyTorch and TensorFlow", "es": "Visión por computador con PyTorch y TensorFlow" },
+        { "en": "Reinforcement learning and MCP", "es": "Aprendizaje por refuerzo y MCP" }
       ]
     }
   ],
   "projects": [
     {
-      "title": "MCP for IT ticket classification",
-      "description": "Development of a machine learning model to classify IT support tickets into different categories based on their content.",
-      "badges": ["Python", "Machine Learning", "MCP"]
+      "id": "twin",
+      "wide": true,
+      "title": { "en": "Industrial digital twin", "es": "Gemelo digital industrial" },
+      "description": {
+        "en": "Digital replica of an industrial environment that brings together data from MQTT, SQL and OPC UA. It includes computer vision to detect people.",
+        "es": "Réplica digital de un entorno industrial que integra datos de MQTT, SQL y OPC UA. Incorpora visión artificial para detectar personas."
+      },
+      "tags": ["MQTT", "OPC UA", "SQL", "computer vision"]
     },
     {
-      "title": "Model training for RLHF",
-      "description": "Development of a course in colaboration with Datacamp related to a model training for Reinforcement Learning for Human Feedback.",
-      "badges": ["Python", "Neural Networks", "RLHF"]
+      "id": "savia",
+      "wide": true,
+      "title": "Savia",
+      "description": {
+        "en": "Web application for running olive farms with no signal, in development. Offline-first architecture: each change is saved on the phone first and syncs with the server when the network is back.",
+        "es": "Aplicación web para gestionar olivares sin cobertura, en desarrollo. Arquitectura offline-first: cada cambio se guarda primero en el móvil y se sincroniza con el servidor cuando vuelve la red."
+      },
+      "tags": ["React", "TypeScript", "IndexedDB", "Supabase", "PostgreSQL", "PostGIS"],
+      "link": { "url": "https://github.com/AlbertoPerezGant/Savia-app", "label": {"en": "Read the code", "es": "Ver el código"} },
+      "architecture": {
+        "images": [
+          { "src": "assets/images/savia-finca.webp", "alt": "Savia: farm page with its shape, area and number of trees" },
+          { "src": "assets/images/savia-olivo.webp", "alt": "Savia: history of one olive tree" }
+        ],
+        "layers": [
+          {
+            "title": { "en": "Interface", "es": "Interfaz" },
+            "detail": { "en": "PWA in React and TypeScript", "es": "PWA en React y TypeScript" }
+          },
+          {
+            "title": { "en": "Data on the phone", "es": "Datos en el móvil" },
+            "detail": { "en": "IndexedDB and an outbox", "es": "IndexedDB y cola de salida" }
+          },
+          {
+            "title": { "en": "Sync", "es": "Sincronización" },
+            "detail": { "en": "Idempotent writes, in order", "es": "Envíos idempotentes, en orden" }
+          },
+          {
+            "title": { "en": "Server", "es": "Servidor" },
+            "detail": { "en": "PostgreSQL and PostGIS, with row level security", "es": "PostgreSQL y PostGIS, con permisos por fila" }
+          }
+        ]
+      }
     },
     {
-      "title": "Data Governance",
-      "description": "Implementation of procedures and dashboard for Data Quality control, using different data sources",
-      "badges": ["Data Quality", "Dashboards", "PowerBI"]
+      "id": "lake",
+      "title": "Data lakehouse",
+      "description": {
+        "en": "AIMPLAS. I led the organisation's data architecture and the pipelines that ingest and model technical and experimental data.",
+        "es": "AIMPLAS. Lideré la arquitectura de datos de la organización y los pipelines que ingieren y modelan datos técnicos y de ensayo."
+      },
+      "tags": ["Microsoft Fabric", "PySpark", "Python"]
     },
     {
-      "title": "Data Pipeline Automation",
-      "description": "Automation of pipelines using Fabric and PySpark for lakehouse ingestions. Also, integration of different platforms via API.",
-      "badges": ["Apache Spark", "ETL", "Python", "Fabric"]
+      "id": "tick",
+      "title": { "en": "IT ticket classifier", "es": "Clasificador de tickets de IT" },
+      "description": {
+        "en": "Machine learning model that assigns each support ticket a category from its content, integrated through MCP.",
+        "es": "Modelo de machine learning que asigna categoría a cada ticket de soporte según su contenido, integrado mediante MCP."
+      },
+      "tags": ["Python", "machine learning", "MCP"]
     },
     {
-      "title": "Inventory optimization with RL",
-      "description": "Development of a reinforcement learning model to optimize inventory management and reduce costs in supply chain operations.",
-      "badges": ["RL", "Python", "Supply Chain"]
+      "id": "leaf",
+      "title": { "en": "Detection in farm images", "es": "Detección en imágenes agrícolas" },
+      "description": {
+        "en": "Object detection in an agricultural setting, with models trained for field images.",
+        "es": "Detección de objetos en entorno agrícola, con modelos entrenados para imágenes de campo."
+      },
+      "tags": ["YOLOv5", "PyTorch", "OpenCV", "computer vision"]
     },
     {
-      "title": "Image Detection",
-      "description": "Development of a project for image detection using YOLOv5 and PyTorch in agriculture enviroment.",
-      "badges": ["YOLO v5", "OpenCV", "Computer Vision"]
+      "id": "stock",
+      "title": { "en": "Purchasing with reinforcement learning", "es": "Compras con aprendizaje por refuerzo" },
+      "description": {
+        "en": "A DQN agent learns when and how much to buy in a simulated inventory, to cut costs.",
+        "es": "Un agente DQN aprende cuándo y cuánto comprar en un inventario simulado para reducir costes."
+      },
+      "tags": ["Python", "DQN", "reinforcement learning"],
+      "link": {
+        "url": "https://github.com/AlbertoPerezGant/Purchases-optimization-in-supply-chain-using-reinforcement-learning",
+        "label": { "en": "Read the code", "es": "Ver el código" }
+      }
     },
     {
-      "title": "Embedded Systems",
-      "description": "Automation of communications between embedded systems and cloud platforms using Python and MQTT.",
-      "badges": ["Python", "MQTT", "IoT"]
+      "id": "fifo",
+      "title": "Cryptax",
+      "description": {
+        "en": "Reads a Binance history, applies FIFO per asset and works out the amounts for the Spanish income tax return.",
+        "es": "Lee el historial de Binance, aplica FIFO por activo y calcula los importes para la declaración de la renta española."
+      },
+      "tags": ["Python", "Pandas", "Streamlit"],
+      "link": { "url": "https://github.com/AlbertoPerezGant/Cryptax", "label": {"en": "Read the code", "es": "Ver el código"} }
     },
     {
-      "title": "Time Series",
-      "description": "Algorithmic development for error detection in time series accelerometers applying also RRN models and customized fourier series over signals.",
-      "badges": ["Time Series", "SVM", "Fourier Analysis"]
+      "id": "wave",
+      "title": { "en": "Faults in accelerometer signals", "es": "Fallos en señales de acelerómetro" },
+      "description": {
+        "en": "Algorithms that find errors in time series by combining Fourier analysis, SVM and recurrent networks.",
+        "es": "Algoritmos que detectan errores en series temporales combinando análisis de Fourier, SVM y redes recurrentes."
+      },
+      "tags": ["Python", "SVM", "RNN", "Fourier"]
     },
     {
-      "title": "Data analysis",
-      "description": "Analysis of large datasets to extract insights and support decision-making processes.",
-      "badges": ["Python", "Pandas", "SQL", "PowerBI"]
+      "id": "iot",
+      "title": { "en": "From device to cloud", "es": "Del dispositivo a la nube" },
+      "description": {
+        "en": "Automated communication between embedded systems and cloud platforms.",
+        "es": "Comunicación automatizada entre sistemas embebidos y plataformas cloud."
+      },
+      "tags": ["Python", "MQTT", "IoT"]
+    },
+    {
+      "id": "qual",
+      "title": { "en": "Data quality control", "es": "Control de calidad del dato" },
+      "description": {
+        "en": "Procedures and a dashboard to monitor the quality of data arriving from several sources.",
+        "es": "Procedimientos y cuadro de mando para vigilar la calidad de datos que llegan de varias fuentes."
+      },
+      "tags": ["Power BI", "data governance"]
+    },
+    {
+      "id": "rlhf",
+      "title": { "en": "Reward modeling for RLHF", "es": "Modelo de recompensa para RLHF" },
+      "description": {
+        "en": "Project launched with DataCamp for the students on its platform. They train a GPT-based model that learns from human ratings to score explanations written by an AI.",
+        "es": "Proyecto lanzado con DataCamp para los estudiantes de su plataforma. Se entrena un modelo basado en GPT que aprende de valoraciones humanas a puntuar explicaciones escritas por una IA."
+      },
+      "tags": ["Python", "LLMs", "RLHF", "TRL", "reinforcement learning"],
+      "link": {
+        "url": "https://www.datacamp.com/projects/2803",
+        "label": { "en": "See the project on DataCamp", "es": "Ver el proyecto en DataCamp" }
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "aimplas",
+      "company": "AIMPLAS",
+      "role": "Data Scientist, Digital Industry",
+      "dates": { "en": "Nov 2021 – present", "es": "Nov 2021 – hoy" },
+      "points": [
+        {
+          "title": { "en": "Architecture.", "es": "Arquitectura." },
+          "detail": {
+            "en": "Led the organisation's data lakehouse, a shared foundation for analytics and AI.",
+            "es": "Lideré el data lakehouse de la organización, base común para analítica e IA."
+          }
+        },
+        {
+          "title": "Pipelines.",
+          "detail": {
+            "en": "Ingestion, transformation and modelling of technical and experimental data with Microsoft Fabric and PySpark.",
+            "es": "Ingesta, transformación y modelado de datos técnicos y experimentales con Microsoft Fabric y PySpark."
+          }
+        },
+        {
+          "title": { "en": "Applied AI.", "es": "IA aplicada." },
+          "detail": {
+            "en": "Machine learning and NLP on technical documents, to extract information and support R&D decisions.",
+            "es": "Machine learning y PLN sobre documentación técnica para extraer información y apoyar decisiones de I+D."
+          }
+        },
+        {
+          "title": { "en": "Delivery.", "es": "Gestión." },
+          "detail": {
+            "en": "R&D projects with industrial partners, automated analysis and data governance.",
+            "es": "Proyectos de I+D con socios industriales, automatización de análisis y gobierno del dato."
+          }
+        }
+      ]
+    },
+    {
+      "id": "upv",
+      "company": "Universitat Politècnica de València",
+      "role": "Machine Learning & Data Engineer",
+      "dates": { "en": "Sep 2019 – Nov 2021", "es": "Sep 2019 – nov 2021" },
+      "points": [
+        {
+          "title": { "en": "Computer vision.", "es": "Visión por computador." },
+          "detail": {
+            "en": "Detection and classification models with TensorFlow and PyTorch, from experiment to practical use.",
+            "es": "Modelos de detección y clasificación con TensorFlow y PyTorch, del experimento al uso práctico."
+          }
+        },
+        {
+          "title": { "en": "Scientific software.", "es": "Software científico." },
+          "detail": {
+            "en": "Automation and reproducible reporting in Python, Bash and MATLAB.",
+            "es": "Automatización e informes reproducibles en Python, Bash y MATLAB."
+          }
+        },
+        {
+          "title": "Hardware.",
+          "detail": {
+            "en": "Design and integration of electronics, embedded systems and prototype validation.",
+            "es": "Diseño e integración de electrónica, sistemas embebidos y validación de prototipos."
+          }
+        }
+      ]
     }
   ],
   "education": [
     {
-      "degree": "Data Science MSc",
-      "school": "Open University of Catalonia (UOC)",
-      "date": "2021 - 2022"
+      "icon": "chart",
+      "degree": { "en": "MSc Data Science", "es": "Máster en Ciencia de Datos" },
+      "short": "UOC",
+      "school": "Universitat Oberta de Catalunya"
     },
     {
-      "degree": "Industrial Engineering MSc",
-      "school": "Polytechnic University of Valencia, UPV",
-      "date": "2017 - 2019"
+      "icon": "building",
+      "degree": { "en": "MSc Industrial Engineering", "es": "Máster en Ingeniería Industrial" },
+      "short": "UPV",
+      "school": "Universitat Politècnica de València"
     },
     {
-      "degree": "Mechanical Engineering",
-      "school": "University of Cordoba UCO",
-      "date": "2012 - 2017"
+      "icon": "gear",
+      "degree": { "en": "Degree in Mechanical Engineering", "es": "Grado en Ingeniería Mecánica" },
+      "short": "UCO",
+      "school": "Universidad de Córdoba"
     }
-  ]
+  ],
+  "stack": [
+    {
+      "name": { "en": "Data", "es": "Datos" },
+      "items": [
+        { "name": "SQL", "usedIn": ["twin", "aimplas", "upv"] },
+        { "name": "PostgreSQL", "usedIn": ["savia"] },
+        { "name": "PostGIS", "usedIn": ["savia"] },
+        { "name": "MySQL" },
+        { "name": "MongoDB" },
+        { "name": "PySpark", "usedIn": ["lake", "aimplas"] },
+        { "name": "Microsoft Fabric", "usedIn": ["lake", "aimplas"] },
+        { "name": "Airflow" },
+        { "name": "Power BI", "usedIn": ["qual"] }
+      ]
+    },
+    {
+      "name": { "en": "AI", "es": "IA" },
+      "items": [
+        { "name": {"en": "LLMs", "es": "LLM"}, "usedIn": ["rlhf"] },
+        { "name": {"en": "NLP", "es": "PLN"}, "usedIn": ["aimplas"] },
+        { "name": "MCP", "usedIn": ["tick"] },
+        { "name": "PyTorch", "usedIn": ["leaf", "upv"] },
+        { "name": "TensorFlow", "usedIn": ["upv"] },
+        { "name": "scikit-learn", "usedIn": ["aimplas"] },
+        { "name": {"en": "computer vision", "es": "visión artificial"}, "usedIn": ["twin", "leaf", "upv"] },
+        { "name": {"en": "reinforcement learning", "es": "aprendizaje por refuerzo"}, "usedIn": ["stock", "rlhf"] }
+      ]
+    },
+    {
+      "name": { "en": "Engineering", "es": "Ingeniería" },
+      "items": [
+        { "name": "MQTT", "usedIn": ["twin", "iot"] },
+        { "name": "OPC UA", "usedIn": ["twin"] },
+        { "name": {"en": "digital twins", "es": "gemelos digitales"}, "usedIn": ["twin"] },
+        { "name": "IoT", "usedIn": ["iot"] },
+        { "name": {"en": "embedded systems", "es": "sistemas embebidos"}, "usedIn": ["iot", "upv"] },
+        { "name": "MATLAB", "usedIn": ["upv"] },
+        { "name": {"en": "Fourier analysis", "es": "análisis de Fourier"}, "usedIn": ["wave"] }
+      ]
+    },
+    {
+      "name": { "en": "Software development", "es": "Desarrollo de software" },
+      "items": [
+        { "name": "Python", "usedIn": ["lake", "tick", "stock", "fifo", "wave", "iot", "rlhf", "aimplas", "upv"] },
+        { "name": "TypeScript", "usedIn": ["savia"] },
+        { "name": "React", "usedIn": ["savia"] },
+        { "name": "PWA", "usedIn": ["savia"] },
+        { "name": "FastAPI" },
+        { "name": "Django" },
+        { "name": "REST" },
+        { "name": "Streamlit", "usedIn": ["fifo"] },
+        { "name": "Azure" },
+        { "name": "Docker" },
+        { "name": "Linux" },
+        { "name": "GitHub Actions", "usedIn": ["savia"] },
+        { "name": "Supabase", "usedIn": ["savia"] },
+        { "name": "Vitest", "usedIn": ["savia"] },
+        { "name": "Playwright", "usedIn": ["savia"] },
+        { "name": "pgTAP", "usedIn": ["savia"] }
+      ]
+    }
+  ],
+  "tags": {
+    "SQL": { "color": "sand" },
+    "PostgreSQL": { "color": "sand" },
+    "PostGIS": { "color": "sand" },
+    "PySpark": { "color": "sand" },
+    "Microsoft Fabric": { "color": "sand" },
+    "Power BI": { "color": "sand" },
+    "data governance": { "color": "sand", "es": "gobierno del dato" },
+    "Pandas": { "color": "sand" },
+    "computer vision": { "color": "mint", "es": "visión artificial" },
+    "reinforcement learning": { "color": "mint", "es": "aprendizaje por refuerzo" },
+    "LLMs": { "color": "mint", "es": "LLM" },
+    "TRL": { "color": "mint" },
+    "machine learning": { "color": "mint" },
+    "YOLOv5": { "color": "mint" },
+    "PyTorch": { "color": "mint" },
+    "OpenCV": { "color": "mint" },
+    "DQN": { "color": "mint" },
+    "SVM": { "color": "mint" },
+    "RNN": { "color": "mint" },
+    "RLHF": { "color": "mint" },
+    "MCP": { "color": "mint" },
+    "MQTT": { "color": "coral" },
+    "OPC UA": { "color": "coral" },
+    "IoT": { "color": "coral" },
+    "Fourier": { "color": "coral" }
+  }
 }

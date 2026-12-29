@@ -11,11 +11,15 @@ JavaScript sin framework ni proceso de compilación. Nginx sirve el contenido de
 
 ```text
 frontend/
-  index.html                 Página principal
+  index.html                 Estructura de la página principal
   privacy.html               Política de privacidad
-  data/data.json             Contenido dinámico del currículum
+  data/data.json             Contenido del currículum (inglés y español)
   assets/css/                Estilos, agrupados por sección
-  assets/js/                 Interactividad y renderizado de datos
+  assets/js/render.js        Genera el contenido a partir de data.json
+  assets/js/site.js          Idioma, menú, carrusel de proyectos y stack
+  assets/js/scenes.js        Escenas 3D
+  assets/js/vendor/          Three.js r180 (no editar)
+  assets/fonts/              Tipografías Newsreader y Montserrat
   assets/images/             Imágenes e iconos
 docker-compose.yml           Servicio Nginx
 nginx.conf                   Configuración del sitio en Nginx
@@ -25,15 +29,23 @@ nginx.conf                   Configuración del sitio en Nginx
 
 - Mantén el sitio estático y sin dependencias de compilación; no introduzcas un
   backend o framework salvo que la tarea lo requiera expresamente.
-- Para cambiar datos del currículum, edita `frontend/data/data.json`. El
-  renderizado de esos datos está en `frontend/assets/js/scripts.js` y usa
-  elementos con identificadores terminados en `-js`.
+- Para cambiar datos del currículum, edita `frontend/data/data.json`. Cada texto
+  es una cadena, si es igual en los dos idiomas, o `{ "en": …, "es": … }`.
+- En `data.json`, `stack[].items[].usedIn` lista los `id` de los proyectos y
+  empleos que usan esa tecnología, y `tags` define el color (`sand`, `mint`,
+  `coral`) y la traducción de las etiquetas de los proyectos.
+- Los títulos de sección, el menú, los botones y los enlaces de contacto están en
+  `frontend/index.html`, con el español en el atributo `data-es`.
+- Al cambiar `data.json`, `site.js` o `scenes.js`, el navegador puede tardar hasta
+  una hora en mostrar la versión nueva por la caché. Si cambia la estructura del
+  JSON, sube el `?v=` en `index.html` y en `render.js` (deben coincidir).
+- La portada 3D de un proyecto es la escena de `frontend/assets/js/scenes.js` que
+  se llama como su `id`. Un proyecto nuevo necesita su escena, o un bloque
+  `architecture` como el de Savia.
 - Los estilos se importan desde `frontend/assets/css/all.css`; conserva la
   organización por sección existente.
-- Los componentes reutilizables del sitio se definen en
-  `frontend/assets/js/components.js`.
-- Mantén `frontend/index.html` y `frontend/privacy.html` en inglés, de acuerdo
-  con el contenido actual del sitio. La documentación para colaboradores puede
+- El inglés es el idioma base de `frontend/index.html`; `frontend/privacy.html`
+  está solo en inglés. La documentación para colaboradores puede
   escribirse en español.
 - No añadas secretos, credenciales ni datos personales nuevos.
 - Evita cambios ajenos al objetivo solicitado y respeta modificaciones que ya

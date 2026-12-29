@@ -1,71 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>albperez</title>
-    <link rel="stylesheet" href="assets/css/all.css">
-    <link rel="preload" href="data/data.json" as="fetch" crossorigin>
-    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alberto Pérez Gant, Full Stack Engineer for data and AI</title>
+<meta name="description" content="Full stack engineer for data and AI in Valencia, Spain. Python, TypeScript, React, PostgreSQL, Microsoft Fabric, PySpark, machine learning. Over 7 years in industrial R&D.">
+<meta property="og:title" content="Alberto Pérez Gant, Full Stack Engineer for data and AI">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Alberto Pérez Gant","jobTitle":"Full Stack Engineer, Data and AI","email":"info@albertoperezgant.com","url":"https://www.albertoperezgant.com","address":{"@type":"PostalAddress","addressLocality":"Valencia","addressCountry":"ES"},"sameAs":["https://www.linkedin.com/in/alberto-p/","https://github.com/AlbertoPerezGant"],"knowsAbout":["Python","TypeScript","React","FastAPI","PostgreSQL","Microsoft Fabric","PySpark","Machine learning","NLP","Computer vision"]}</script>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="stylesheet" href="assets/css/all.css?v=3">
+<link rel="preload" href="data/data.json?v=4" as="fetch" crossorigin>
+<link rel="modulepreload" href="assets/js/render.js">
+<link rel="modulepreload" href="assets/js/vendor/three.module.min.js">
+<link rel="modulepreload" href="assets/js/vendor/three.core.min.js">
 </head>
 <body>
-    <nav class="navbar" data-component="navbar"></nav>
-    <section id="home" class="container main-container">
-        <div class="hero-heading">
-            <h1 id="hero-title-js" class="hero-title"></h1>
-            <img class="hero-photo" src="assets/images/foto_albperez.webp" alt="Portrait of Alberto Perez Gant" width="160" height="160">
-        </div>
-        <div id="hero-subtitle-js" class="hero-subtitle"></div>
-        <div class="hero-description">
-            <p id="hero-description-js"></p>
-        </div>
-        <div class="hero-buttons">
-            <a href="#projects" class="hero-btn-primary">View My Work</a>
-            <a href="#contact" class="hero-btn-secondary">Contact</a>
-        </div>
-    </section>
-    <div class="container main-container">
-        <div id="skills" class="skills">
-            <h2>Skills</h2>
-            <div id="skills-badges-js" class="skills-badges"></div>
-        </div>
 
-        <!-- Experience Section (stacked cards) -->
-        <div id="experience" class="experience-section">
-            <h2>Professional Experience</h2>
-            <div id="experience-list-js" class="experience-list"></div>
-        </div>
+<header class="top" id="top"><div>
+<a class="me" href="#home">Alberto Pérez Gant</a>
+<nav id="nav" aria-label="Sections"><a href="#expertise" data-es="Especialidad">Expertise</a><a href="#work" data-es="Proyectos">Projects</a><a href="#experience" data-es="Experiencia">Experience</a><a href="#stack">Stack</a><a href="#contact" data-es="Contacto">Contact</a></nav>
+<div class="end"><label class="sw"><input type="checkbox" id="lang" role="switch" aria-label="Español"><i></i><span>EN</span><span>ES</span></label><button id="menu" aria-expanded="false" aria-controls="nav" data-es="Menú">Menu</button></div>
+</div><div class="way" id="way" role="progressbar" aria-label="Page read" aria-valuemin="0" aria-valuemax="100"><i></i><div id="roll"><u></u></div></div></header>
 
-        <!-- Projects Section v2 -->
-        <div id="projects" class="projects-section-v2">
-          <h2>Featured Projects</h2>
-          <div id="projects-grid-js" class="projects-grid-v2"></div>
-        </div>
+<section class="hero" id="home">
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="say">
+<h1 id="hero-title"></h1>
+<p id="hero-text"></p>
+<div class="cta"><a class="btn full" href="#work" data-es="Ver mi trabajo">See my work</a><a class="btn" href="assets/documents/cv_alberto_perez.pdf" data-es="Descargar CV">Download CV</a></div>
+</div>
+<div class="modes" id="modes" role="group" aria-label="Background"><button aria-pressed="true" data-es="Datos">Data</button><button aria-pressed="false" data-es="Ingeniería">Engineering</button><button aria-pressed="false" data-es="IA">AI</button></div>
+<button id="pause" aria-label="Pause motion"><i></i></button>
+</section>
 
-        <!-- Education Section -->
-        <div id="education" class="education-section">
-            <h2>Education</h2>
-            <div id="education-list-js" class="education-list"></div>
-        </div>
+<section class="in who">
+<div class="pic live"><img class="tilt" loading="lazy" src="assets/images/alberto.webp" width="800" height="800" alt="Alberto Pérez Gant"></div>
+<div>
+<h2 id="greeting"></h2>
+<p class="hi" id="about"></p>
+<ul class="facts" id="facts"></ul>
+</div>
+</section>
 
-        <section id="contact" class="contact-section">
-            <h2>Contact</h2>
-            <p>For professional enquiries, you can find me here:</p>
-            <div class="social-links">
-                <a href="assets/documents/cv_alberto_perez.pdf" class="social-link download-link" download>
-                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v4h14v-4"/></svg>
-                    <span>Download CV</span>
-                </a>
-                <a href="https://www.linkedin.com/in/alberto-p/" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/AlbertoPerezGant" target="_blank" rel="noopener noreferrer" class="social-link">GitHub <span aria-hidden="true">↗</span></a>
-                <a href="mailto:info@albertoperezgant.com" class="social-link">Email <span aria-hidden="true">↗</span></a>
-            </div>
-        </section>
+<section class="in" id="expertise" style="padding-block:clamp(56px,6vw,84px)">
+<h2 class="lab" style="font-family:inherit" data-es="Especialidad">Expertise</h2>
+<div class="three" id="areas"></div>
+</section>
 
-    </div>
-    <a class="back-to-top" href="#home" aria-label="Back to top" title="Back to top">↑</a>
-    <footer class="footer" data-component="footer"></footer>
-    <script src="assets/js/components.js?v=2"></script>
-    <script src="assets/js/scripts.js?v=2"></script>
+<section id="work">
+<div class="in wh"><h2 data-es="Proyectos">Selected projects</h2><div class="arr"><button id="prev" aria-label="Previous projects">←</button><button id="next" aria-label="Next projects">→</button></div></div>
+<div class="in picked" id="picked" aria-live="polite" hidden></div>
+<div class="rail" id="rail" tabindex="0" role="region" aria-label="Projects"></div>
+</section>
+
+<section class="in" id="experience">
+<h2 data-es="Experiencia">Experience</h2>
+</section>
+
+<section class="stk" id="stack"><div class="in"><div class="sh"><h2>Stack</h2><div class="tabs" id="tabs" role="group" aria-label="Stack"></div></div>
+<div class="lab2" id="lab2" hidden><div class="pool" id="pool"></div><div class="info" id="info" aria-live="polite"></div></div>
+<table id="stacklist"></table></div></section>
+
+<footer><section class="bye" id="contact"><div class="in">
+<h2 data-es="¿Construimos algo?">Shall we build something?</h2>
+<div class="mail"><a href="mailto:info@albertoperezgant.com">info@albertoperezgant.com</a><button class="btn" id="copy" data-es="Copiar email">Copy email</button></div>
+<canvas data-s="pit" aria-hidden="true"></canvas>
+<div class="foot"><span>© 2026 Alberto Pérez Gant</span><a href="https://www.linkedin.com/in/alberto-p/" data-tip="LinkedIn|LinkedIn" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="assets/images/icons.svg#linkedin"/></svg></a><a href="https://github.com/AlbertoPerezGant" data-tip="GitHub|GitHub" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="assets/images/icons.svg#github"/></svg></a><a class="lb" href="assets/documents/cv_alberto_perez.pdf"><svg aria-hidden="true"><use href="assets/images/icons.svg#cv"/></svg><span data-es="Descargar CV">Download CV</span></a><a class="lb" href="privacy.html"><svg aria-hidden="true"><use href="assets/images/icons.svg#privacy"/></svg><span data-es="Privacidad">Privacy</span></a></div>
+</div></section></footer>
+
+<script type="module" src="assets/js/site.js?v=4"></script>
+<script type="module" src="assets/js/scenes.js?v=4"></script>
 </body>
 </html>
