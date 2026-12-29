@@ -1,4 +1,4 @@
-import { data, en } from './render.js?v=5';
+import { data, en } from './render.js?v=7';
 {
 const $=i=>document.getElementById(i);
 // ---------- Language: English lives in the HTML, Spanish in data-es ----------

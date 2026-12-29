@@ -1,7 +1,7 @@
 // Builds the page content from data/data.json. site.js and scenes.js import this module,
 // so they only start once everything is in the document.
 // A text is either a plain string or { en, es }; the Spanish one goes to data-es, which site.js reads.
-const response = await fetch('data/data.json?v=5');
+const response = await fetch('data/data.json?v=7');
 if (!response.ok) throw new Error(`data.json: HTTP ${response.status}`);
 export const data = await response.json();
 export const en = (text) => text.en ?? text;
@@ -57,7 +57,8 @@ $('rail').append(...data.projects.map((project) => {
 // Experience and education
 $('experience').append(
   ...data.experience.map((job) => box('div', { class: 'job', id: `j-${job.id}` },
-    box('div', {}, say('h3', job.company), say('p', job.role), say('p', job.dates, { class: 'soft' })),
+    box('div', {}, ...(job.logo ? [box('img', { ...job.logo, height: 48, loading: 'lazy' })] : []),
+      say('h3', job.company), ...(job.unit ? [say('p', job.unit, { class: 'unit' })] : []), say('p', job.role), say('p', job.dates, { class: 'soft' })),
     box('ul', {}, ...job.points.map((point) => box('li', {}, say('b', point.title), ' ', say('span', point.detail)))))),
   box('div', { class: 'edu' }, ...data.education.map((study) => box('div', {},
     box('div', { class: 'mk' }, box('i', {}, icon(study.icon))), say('b', study.degree),

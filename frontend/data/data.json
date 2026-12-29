@@ -40,7 +40,7 @@
     {
       "scene": "gears",
       "distance": 8.4,
-      "title": { "en": "Engineering", "es": "Ingeniería" },
+      "title": { "en": "Software engineering", "es": "Ingeniería de software" },
       "description": {
         "en": "I build the whole application: database, API and interface. With permissions, tests and continuous integration from the start.",
         "es": "Construyo la aplicación entera: base de datos, API e interfaz. Con permisos, tests e integración continua desde el principio."
@@ -207,6 +207,7 @@
     {
       "id": "aimplas",
       "company": "AIMPLAS",
+      "logo": { "src": "assets/images/aimplas.webp", "alt": "" },
       "role": "Data Scientist, Digital Industry",
       "dates": { "en": "Nov 2021 – present", "es": "Nov 2021 – hoy" },
       "points": [
@@ -243,6 +244,8 @@
     {
       "id": "upv",
       "company": "Universitat Politècnica de València",
+      "unit": { "en": "Institute for Multidisciplinary Mathematics (IMM)", "es": "Instituto de Matemática Multidisciplinar (IMM)" },
+      "logo": { "src": "assets/images/imm.webp", "alt": "IMM" },
       "role": "Machine Learning & Data Engineer",
       "dates": { "en": "Sep 2019 – Nov 2021", "es": "Sep 2019 – nov 2021" },
       "points": [

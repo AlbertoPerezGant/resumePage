@@ -1,6 +1,6 @@
 // 3D scenes of the portfolio. Two renderers: one draws the hero, the other draws every
 // small scene in turn and copies the picture to that scene's own <canvas data-s="name">.
-import './render.js?v=5'; // the canvases must exist first
+import './render.js?v=7'; // the canvases must exist first
 import * as T from './vendor/three.module.min.js';
 
 const C = { sand: 0xf4c566, coral: 0xff7152, mint: 0x86e3cd, ivory: 0xf7f4ec, teal: 0x1d6f6a, night: 0x12302f, violet: 0x8d7bff };
@@ -78,6 +78,7 @@ function hero() {
     else { const e = net[i], w = Math.max(0, Math.sin(e.v.length() * 2.6 - t * 2.2 + e.v.y)); o.p.copy(e.v).multiplyScalar(1 + w * 0.03); const s = e.s * (1 + w * (i ? 0.55 : 0.08)); o.s.set(s, s, s); o.c = e.c; o.rz = 0; }
   };
   const VIEW = [[0.42, 0.7], [0.12, -0.42], [0.15, 0]], look = { rx: 0.42, ry: 0.7, dx: 0, dy: 0, sx: 0, sy: 0 }, col = [...Array(N)].map(() => new T.Color(C.ivory));
+  const TURN = 7; // seconds each hero mode stays on screen
   let mode = 0, t = 0, hold = 0, wide = true, press = null, unit = 1; const mouse = new T.Vector2(9, 9), ray = new T.Raycaster(), inv = new T.Matrix4(), o = { p: new T.Vector3(), s: new T.Vector3() };
   const btns = [...$('modes').children], pick = (i) => { mode = i; hold = 0; btns.forEach((b, k) => b.setAttribute('aria-pressed', k == i)); wake(); if (!run) for (let k = 0; k < 220; k++) step(0.016, true); };
   btns.forEach((b, i) => (b.onclick = () => pick(i)));
@@ -91,7 +92,7 @@ function hero() {
   addEventListener('pointercancel', () => { press = null; mouse.set(9, 9); cv.classList.remove('grab'); });
   const boom = () => { if (!run) return; for (let i = 0; i < N; i++) vel[i].add(V.copy(pos[i]).normalize().multiplyScalar(5 + 9 * R()).add(W.set(R() - 0.5, R() - 0.5, R() - 0.5).multiplyScalar(7))); };
   const step = (dt, quiet) => {
-    if (!quiet) { t += dt; if (!press) hold += dt; if (hold > 11) pick((mode + 1) % 3); }
+    if (!quiet) { t += dt; if (!press) hold += dt; if (hold > TURN) pick((mode + 1) % 3); btns[mode].style.setProperty('--p', hold / TURN); }
     const f = Math.min(1, dt * 5); uR.value = lerp(uR.value, mode == 2 ? 1 : 0, Math.min(1, dt * 3)); lm.opacity = lerp(lm.opacity, mode == 2 ? 0.34 : 0, Math.min(1, dt * (mode == 2 ? 1.4 : 7)));
     look.sx = lerp(look.sx, mouse.x > 5 ? 0 : mouse.x * 0.28, f * 0.5); look.sy = lerp(look.sy, mouse.y > 5 ? 0 : -mouse.y * 0.18, f * 0.5);
     if (!press) { look.dx = lerp(look.dx, Math.round(look.dx / TAU) * TAU, dt * 0.7); look.dy = lerp(look.dy, 0, dt * 0.9); }
