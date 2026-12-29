@@ -7,7 +7,8 @@ agentes compatibles con `AGENTS.md`.
 
 Sitio estático de portfolio y currículum personal. El frontend usa HTML, CSS y
 JavaScript sin framework ni proceso de compilación. Nginx sirve el contenido de
-`frontend/` y Docker Compose publica el servicio en el puerto `8080`.
+`frontend/` y Docker Compose publica el servicio en el puerto `8080`,
+accesible solo desde el propio equipo (`127.0.0.1`).
 
 ```text
 frontend/
@@ -40,6 +41,14 @@ nginx.conf                   Configuración del sitio en Nginx
   una hora en mostrar la versión nueva por la caché. Si cambia la estructura del
   JSON, sube el `?v=` de `data.json` y `render.js` en todos los archivos que los
   cargan (`index.html`, `render.js`, `site.js` y `scenes.js`).
+- Las fuentes, las imágenes y `vendor/` se guardan 30 días en caché: si cambias uno
+  de esos archivos, cámbiale el nombre o añade `?v=` donde se carga.
+- La política de seguridad (CSP) de `nginx.conf` solo permite recursos del propio
+  sitio y bloquea los atributos `style` y los scripts en línea. Pon los estilos en
+  `assets/css/`; si añades un recurso externo, autorízalo en la CSP.
+- `frontend/.well-known/security.txt` caduca: renueva su `Expires` antes del
+  1 de diciembre de 2027.
+- Las fuentes solo incluyen los pesos usados: Newsreader 400-500 y Montserrat 400-700.
 - La portada 3D de un proyecto es la escena de `frontend/assets/js/scenes.js` que
   se llama como su `id`. Un proyecto nuevo necesita su escena, o un bloque
   `architecture` como el de Savia.

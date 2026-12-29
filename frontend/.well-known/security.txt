@@ -1,0 +1,4 @@
+Contact: mailto:info@albertoperezgant.com
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://www.albertoperezgant.com/.well-known/security.txt
