@@ -1,7 +1,7 @@
 // Builds the page content from data/data.json. site.js and scenes.js import this module,
 // so they only start once everything is in the document.
 // A text is either a plain string or { en, es }; the Spanish one goes to data-es, which site.js reads.
-const response = await fetch('data/data.json?v=7');
+const response = await fetch('data/data.json?v=8');
 if (!response.ok) throw new Error(`data.json: HTTP ${response.status}`);
 export const data = await response.json();
 export const en = (text) => text.en ?? text;
@@ -50,7 +50,8 @@ $('rail').append(...data.projects.map((project) => {
   const card = box('article', { class: project.wide ? 'live wide' : 'live', id: `p-${project.id}` },
     project.architecture ? diagram(project.architecture) : scene(project.id, 9.6, { class: 'tilt' }),
     say('h3', project.title), say('p', project.description), say('p', project.tags.join(', '), { class: 't' }));
-  if (project.link) card.append(say('a', project.link.label, { href: project.link.url }));
+  const links = project.links ?? (project.link ? [project.link] : []);
+  if (links.length) card.append(box('p', { class: 'links' }, ...links.map(({ url, label }) => say('a', label, { href: url }))));
   return card;
 }));
 

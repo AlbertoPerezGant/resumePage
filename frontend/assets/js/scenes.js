@@ -1,6 +1,6 @@
 // 3D scenes of the portfolio. Two renderers: one draws the hero, the other draws every
 // small scene in turn and copies the picture to that scene's own <canvas data-s="name">.
-import './render.js?v=7'; // the canvases must exist first
+import './render.js?v=8'; // the canvases must exist first
 import * as T from './vendor/three.module.min.js';
 
 const C = { sand: 0xf4c566, coral: 0xff7152, mint: 0x86e3cd, ivory: 0xf7f4ec, teal: 0x1d6f6a, night: 0x12302f, violet: 0x8d7bff };

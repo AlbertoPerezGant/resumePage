@@ -23,7 +23,7 @@ frontend/
   assets/fonts/              Tipografías Newsreader y Montserrat
   assets/images/             Imágenes e iconos
 docker-compose.yml           Servicio Nginx
-nginx.conf                   Configuración del sitio en Nginx
+nginx.conf                   Configuración del sitio en Nginx, y de Savia en /savia/
 ```
 
 ## Convenciones de trabajo
@@ -57,6 +57,9 @@ nginx.conf                   Configuración del sitio en Nginx
 - El inglés es el idioma base de `frontend/index.html`; `frontend/privacy.html`
   está solo en inglés. La documentación para colaboradores puede
   escribirse en español.
+- `/savia/` es otra aplicación (repositorio `Savia-app`), ya compilada en
+  `/home/webdev/deploy/savia-web`. Tiene su propia CSP en `nginx.conf`.
+- Un proyecto de `data.json` puede llevar un enlace (`link`) o varios (`links`).
 - No añadas secretos, credenciales ni datos personales nuevos.
 - Evita cambios ajenos al objetivo solicitado y respeta modificaciones que ya
   existan en el árbol de trabajo.
